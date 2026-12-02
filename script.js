@@ -368,10 +368,12 @@ window.addEventListener('scroll', () => {
     btn.textContent = isEN ? 'VI' : 'EN';
     btn.dataset.tooltip = isEN ? '🇻🇳 Xem bằng Tiếng Việt' : '🇬🇧 View in English';
 
-    // Sync CV download links to current language
+    // Sync CV / Portfolio download links to current language
     ['nav-download', 'footer-download'].forEach(id => {
       const el = document.getElementById(id);
-      if (el) el.href = isEN ? 'letanthinh-cv-en.pdf' : 'letanthinh-cv-vi.pdf';
+      if (el) el.href = isEN
+        ? 'andrew-style/Thinh_Portfolio_2026.pdf'
+        : 'cv-truong-nhom-social/Le_Tan_Thinh_CV_Truong_Nhom_Social_Media_2026-11.pdf';
     });
 
     // Plain text swaps

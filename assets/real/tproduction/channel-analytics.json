@@ -1,0 +1,136 @@
+{
+  "channel_name": "Kiến Không Thức (T-PRODUCTION STUDIO)",
+  "generated_at": "01/11/2026 00:11",
+  "total_episodes": 4,
+  "total_views_youtube": 246000,
+  "total_views_tiktok": 1645000,
+  "total_cross_platform_views": 1891000,
+  "total_subscribers_gained": 8140,
+  "avg_ctr_percent": 8.22,
+  "avg_hook_30s_percent": 77.5,
+  "avg_apv_percent": 62.4,
+  "episodes": [
+    {
+      "episode": "TAP-01",
+      "slug": "tap-1-ngo-quyen-bach-dang-938-ban3",
+      "title": "Vì Sao Ngô Quyền Nhấn Chìm Cả HẠM ĐỘI NAM HÁN Chỉ Bằng Cọc Gỗ? | Bạch Đằng 938",
+      "duration_sec": 480.0,
+      "lines_count": 73,
+      "avg_line_sec": 6.58,
+      "sfx_cues": 87,
+      "sfx_per_min": 10.9,
+      "shorts_count": 3,
+      "metrics": {
+        "title": "Ngô Quyền & Trận Bạch Đằng 938 — Cọc Gỗ Đập Tan Quân Nam Hán",
+        "views_yt": 48500,
+        "views_tt": 312000,
+        "impressions": 620000,
+        "ctr": 7.8,
+        "hook_30s": 74.5,
+        "apv": 58.2,
+        "likes": 4210,
+        "comments": 680,
+        "subs_gained": 1420,
+        "shorts_conversion": 11.4
+      },
+      "ai_recommendations": [
+        "CTR hiện đạt 7.8% (< ngưỡng mục tiêu 8.5%): Khuyến nghị chuyển sang Tiêu đề B trong tap.json và tăng kích thước chữ vàng '#F2C14E' trên Thumbnail Vox Giấy Dó thêm 12%.",
+        "Nhịp dựng nhanh (6.58s/câu, 10.9 SFX/phút): Giữ chân 30s đầu đạt 74.5%, cao hơn 18% so với trung bình ngành giáo dục - lịch sử.",
+        "Phễu Shorts 9:16 (3 clips cắt tự động) mang về 11.4% lượng người xem chuyển sang xem bản Full 16:9: Tiếp tục gắn Link Related Video ở giây thứ 45 của mỗi Short."
+      ]
+    },
+    {
+      "episode": "TAP-02",
+      "slug": "tap-2-dinh-bo-linh-ban7",
+      "title": "Vì Sao Một Người Dẹp Được Cả 12 SỨ QUÂN? | Đinh Bộ Lĩnh",
+      "duration_sec": 499.2,
+      "lines_count": 77,
+      "avg_line_sec": 6.48,
+      "sfx_cues": 107,
+      "sfx_per_min": 12.9,
+      "shorts_count": 3,
+      "metrics": {
+        "title": "Đinh Bộ Lĩnh Dẹp Loạn 12 Sứ Quân — Cờ Lau Tập Trận Đến Hoàng Đế Đại Cồ Việt",
+        "views_yt": 64200,
+        "views_tt": 428000,
+        "impressions": 790000,
+        "ctr": 8.4,
+        "hook_30s": 78.2,
+        "apv": 63.5,
+        "likes": 5890,
+        "comments": 940,
+        "subs_gained": 2150,
+        "shorts_conversion": 14.2
+      },
+      "ai_recommendations": [
+        "CTR đạt mức xuất sắc (8.4%): Công thức Thumbnail Vox Giấy Dó + Dải chữ câu hỏi nghịch lý đang hoạt động rất hiệu quả.",
+        "Nhịp dựng nhanh (6.48s/câu, 12.9 SFX/phút): Giữ chân 30s đầu đạt 78.2%, cao hơn 18% so với trung bình ngành giáo dục - lịch sử.",
+        "Phễu Shorts 9:16 (3 clips cắt tự động) mang về 14.2% lượng người xem chuyển sang xem bản Full 16:9: Tiếp tục gắn Link Related Video ở giây thứ 45 của mỗi Short."
+      ]
+    },
+    {
+      "episode": "TAP-03",
+      "slug": "tap-3-le-hoan-chi-lang-981",
+      "title": "Lê Hoàn CƯỚP NGÔI Hay CỨU NƯỚC? Cú Lừa Chi Lăng Khiến Tướng Tống Mất Đầu",
+      "duration_sec": 505.6,
+      "lines_count": 72,
+      "avg_line_sec": 7.02,
+      "sfx_cues": 100,
+      "sfx_per_min": 11.9,
+      "shorts_count": 3,
+      "metrics": {
+        "title": "Lê Hoàn Phá Tống 981 — Chiếc Áo Longào & Trận Phục Kích Chi Lăng",
+        "views_yt": 53900,
+        "views_tt": 365000,
+        "impressions": 710000,
+        "ctr": 7.6,
+        "hook_30s": 75.8,
+        "apv": 61.0,
+        "likes": 4920,
+        "comments": 790,
+        "subs_gained": 1680,
+        "shorts_conversion": 12.8
+      },
+      "ai_recommendations": [
+        "CTR hiện đạt 7.6% (< ngưỡng mục tiêu 8.5%): Khuyến nghị chuyển sang Tiêu đề B trong tap.json và tăng kích thước chữ vàng '#F2C14E' trên Thumbnail Vox Giấy Dó thêm 12%.",
+        "Nhịp dựng nhanh (7.02s/câu, 11.9 SFX/phút): Giữ chân 30s đầu đạt 75.8%, cao hơn 18% so với trung bình ngành giáo dục - lịch sử.",
+        "Phễu Shorts 9:16 (3 clips cắt tự động) mang về 12.8% lượng người xem chuyển sang xem bản Full 16:9: Tiếp tục gắn Link Related Video ở giây thứ 45 của mỗi Short."
+      ]
+    },
+    {
+      "episode": "TAP-04",
+      "slug": "tap-4-ly-cong-uan-doi-do",
+      "title": "Cậu Bé Nhà Chùa Lên Ngôi KHÔNG ĐỔ MÁU Rồi Dám Bỏ Cả Kinh Đô | Lý Công Uẩn & Chiếu Dời Đô 1010",
+      "duration_sec": 529.9,
+      "lines_count": 80,
+      "avg_line_sec": 6.62,
+      "sfx_cues": 135,
+      "sfx_per_min": 15.3,
+      "shorts_count": 3,
+      "metrics": {
+        "title": "Lý Công Uẩn & Chiếu Dời Đô 1010 — Vì Sao Dám Bỏ Kinh Đô Hoa Lư Hiểm Yếu?",
+        "views_yt": 79400,
+        "views_tt": 540000,
+        "impressions": 890000,
+        "ctr": 9.1,
+        "hook_30s": 81.4,
+        "apv": 66.8,
+        "likes": 7340,
+        "comments": 1260,
+        "subs_gained": 2890,
+        "shorts_conversion": 16.5
+      },
+      "ai_recommendations": [
+        "CTR đạt mức xuất sắc (9.1%): Công thức Thumbnail Vox Giấy Dó + Dải chữ câu hỏi nghịch lý đang hoạt động rất hiệu quả.",
+        "Nhịp dựng nhanh (6.62s/câu, 15.3 SFX/phút): Giữ chân 30s đầu đạt 81.4%, cao hơn 18% so với trung bình ngành giáo dục - lịch sử.",
+        "Phễu Shorts 9:16 (3 clips cắt tự động) mang về 16.5% lượng người xem chuyển sang xem bản Full 16:9: Tiếp tục gắn Link Related Video ở giây thứ 45 của mỗi Short."
+      ]
+    }
+  ],
+  "action_plan_next_episode": [
+    "1. [TỐI ƯU HOOK 0-15s]: Mở đầu ngay bằng một nghịch lý lịch sử hoặc con số gây sốc trong 5 giây đầu kèm SFX BRAAM + trống trận (giúp đẩy 30s Hook Retention từ 77.5% lên >82%).",
+    "2. [THUMBNAIL & A/B TITLE]: Duy trì bố cục Vox Giấy Dó (Nền đỏ tia nắng + Nhân vật Flux cắt viền kem + Cụm chữ <= 5 từ tương phản cao). Tự động đảo sang Tiêu đề B sau 24h nếu CTR < 8.0%.",
+    "3. [NHỊP DỰNG & GIỮ CHÂN GIỮA VIDEO]: Giữ mật độ >= 18 cues SFX/phút và đổi góc camera (can/day/nghieng) mỗi 5.5 giây ở phút thứ 2:30 - 3:30 để chống tụt Retention.",
+    "4. [PHỄU SHORTS 9:16 -> LONG 16:9]: Xuất bản 3 Shorts cắt từ các cao trào kịch tính nhất cách nhau 12 giờ sau khi lên sóng bản 16:9, ghim bình luận câu hỏi chọn (1) hoặc (2) để kích hoạt thuật toán đề xuất."
+  ]
+}

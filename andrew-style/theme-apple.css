@@ -1,0 +1,192 @@
+/* ===== APPLE / iOS LIQUID GLASS UI SKIN (giữ nguyên bố cục 42 slide gốc) ===== */
+:root{
+  --red:#E01E26;
+  --red-deep:#8C1016;
+  --red-mid:#BD161D;
+  --red-hot:#F0353B;
+  --ink:#1D1D1F;
+  --muted:#6E6E73;
+  --paper:#F5F5F7;
+  --line:rgba(0,0,0,.08);
+  --grad:linear-gradient(155deg,#C81920 0%,#E83238 100%);
+  --grad-card:linear-gradient(150deg,#E83238 0%,#B8141B 100%);
+  --f-head:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Be Vietnam Pro',sans-serif;
+  --glass-bg:rgba(255,255,255,.74);
+  --glass-border:rgba(255,255,255,.92);
+  --glass-shadow:inset 0 1px 0 rgba(255,255,255,.98),inset 0 -1px 0 rgba(0,0,0,.03),0 2px 4px rgba(0,0,0,.03),0 14px 34px rgba(15,15,20,.07),0 28px 60px rgba(15,15,20,.04);
+  --glass-dark-bg:rgba(20,20,24,.76);
+  --glass-dark-border:rgba(255,255,255,.22);
+  --spring:cubic-bezier(.22,1,.36,1);
+}
+
+html,body{background:#E8E8ED}
+body{font-family:var(--f-head);color:var(--ink)}
+
+/* Apple Keynote Ambient Canvas (chiều sâu quang học 3 lớp cho Liquid Glass phản xạ) */
+.paper{
+  background-color:#F5F5F7;
+  background-image:
+    radial-gradient(940px 640px at 8% 6%, rgba(224,30,38,.095), transparent 66%),
+    radial-gradient(960px 660px at 92% 90%, rgba(255,138,120,.115), transparent 66%),
+    radial-gradient(700px 500px at 52% 46%, rgba(255,255,255,.9), transparent 72%);
+  background-size:100% 100%;
+}
+
+/* Optical SF Typography + subtle micro-depth */
+.h-title,.s-title,.center-title,.hero-role,.mv-title,.imp-t{letter-spacing:-.03em}
+.hero-name{letter-spacing:-.04em}
+.hero-name b,.hero-years b{text-shadow:0 12px 32px rgba(224,30,38,.18)}
+.t b,.bc b,.result-strip b,.stat b,.hero-years b{font-variant-numeric:tabular-nums}
+
+/* Liquid Glass Cards & Surfaces — Layered Contact + Ambient Shadow */
+.card,.step,.phase,.ptable,.rule,.gantt,.week div,.loop5 div,.shift-row div,.audit div,.pipe .pc,.comp-col,.yt-card,.ep,.ws-card:not(.dark){
+  background:var(--glass-bg);
+  backdrop-filter:blur(28px) saturate(195%);
+  -webkit-backdrop-filter:blur(28px) saturate(195%);
+  border:1px solid var(--glass-border);
+  box-shadow:var(--glass-shadow);
+  transition:transform 260ms var(--spring),box-shadow 260ms var(--spring);
+}
+.step:hover,.pipe .pc:hover,.rule:hover,.ep:hover{
+  transform:translateY(-3px);
+  box-shadow:inset 0 1px 0 #fff,0 4px 10px rgba(0,0,0,.04),0 22px 48px rgba(15,15,20,.11);
+}
+.card,.ptable,.ep,.ws-card,.phase{border-radius:32px}
+.step,.pipe .pc,.rule,.comp-col,.week div,.loop5 div,.shift-row div{border-radius:24px}
+
+/* Liquid Glass Pills, Tags & Controls */
+.hero .hello{
+  background:rgba(255,255,255,.8);
+  backdrop-filter:blur(24px) saturate(190%);
+  -webkit-backdrop-filter:blur(24px) saturate(190%);
+  border:1px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 #fff,0 2px 6px rgba(0,0,0,.04),0 12px 28px rgba(0,0,0,.08);
+}
+.tag{
+  background:var(--glass-dark-bg);
+  backdrop-filter:blur(26px) saturate(190%);
+  -webkit-backdrop-filter:blur(26px) saturate(190%);
+  border:1px solid var(--glass-dark-border);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.36),0 6px 14px rgba(0,0,0,.14),0 18px 38px rgba(0,0,0,.22);
+  border-radius:999px;
+}
+.hero-cta{
+  background:rgba(24,24,28,.52);
+  backdrop-filter:blur(32px) saturate(210%);
+  -webkit-backdrop-filter:blur(32px) saturate(210%);
+  border:1.5px solid rgba(255,255,255,.48);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.48),0 12px 30px rgba(0,0,0,.2),0 24px 52px rgba(0,0,0,.22);
+}
+.btn-red{
+  background:linear-gradient(145deg,#FF4248,#D41920);
+  border:1px solid rgba(255,255,255,.58);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.52),0 8px 22px rgba(212,25,32,.38),0 2px 6px rgba(0,0,0,.12);
+  transition:transform 120ms ease-out,box-shadow 200ms var(--spring);
+}
+.btn-red:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 12px 28px rgba(212,25,32,.46)}
+.btn-red:active,.btn-ghost:active,.proof-link:active{transform:scale(.96)}
+
+.pills span,.opills span,.chip,.proof-link{
+  background:rgba(255,255,255,.82);
+  backdrop-filter:blur(18px) saturate(185%);
+  -webkit-backdrop-filter:blur(18px) saturate(185%);
+  border:1px solid rgba(0,0,0,.09);
+  box-shadow:inset 0 1px 0 #fff,0 4px 12px rgba(0,0,0,.05);
+}
+.opills span,.chip{border-color:rgba(224,30,38,.3);color:var(--ink)}
+.proof-link{border-radius:999px;border-color:rgba(0,0,0,.11)}
+.proof-link:hover{background:#fff;border-color:var(--red);box-shadow:0 8px 22px rgba(224,30,38,.16)}
+
+/* Hero Arc — Multi-layer Optical Glass Sphere + Subtle Crimson Bounce */
+.hero-arc{
+  background:radial-gradient(circle at 50% 16%,#FF5A5F 0%,#E01E26 48%,#8C0E14 100%);
+  box-shadow:inset 0 3px 36px rgba(255,255,255,.46),0 22px 60px rgba(224,30,38,.28),0 48px 110px rgba(224,30,38,.16);
+}
+.hero-photo{filter:brightness(1.03) contrast(1.02) drop-shadow(0 10px 20px rgba(0,0,0,.13)) drop-shadow(0 24px 42px rgba(140,14,20,.16))}
+
+/* Red & Dark Panels — iOS Translucent Vibrancy + Soft Rim Glow */
+.ov-card{
+  background:linear-gradient(160deg,rgba(222,26,34,.94),rgba(138,14,20,.98));
+  border:1px solid rgba(255,255,255,.34);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.46),0 14px 32px rgba(140,16,22,.16),0 32px 70px rgba(140,16,22,.22);
+}
+.ov-body{
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(24px);
+}
+.red-panel,.red-band{
+  background:linear-gradient(155deg,rgba(222,26,34,.95),rgba(130,12,18,.99));
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 18px 42px rgba(140,16,22,.2),0 36px 80px rgba(140,16,22,.22);
+}
+.result-strip div,.stat,.bc,.pipe .pc.redc,.shift-row div:last-child,.loop5 div.on{
+  background:linear-gradient(150deg,rgba(34,16,18,.88),rgba(14,12,15,.94));
+  backdrop-filter:blur(26px) saturate(185%);
+  -webkit-backdrop-filter:blur(26px) saturate(185%);
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 8px 20px rgba(0,0,0,.18),0 22px 46px rgba(0,0,0,.22);
+}
+.bc.lead,.t.lead{
+  background:linear-gradient(145deg,#FF484E 0%,#D81C23 50%,#860E14 100%);
+  border:1px solid rgba(255,255,255,.45);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.58),0 16px 38px rgba(224,30,38,.3),0 34px 80px rgba(224,30,38,.26);
+}
+
+/* iPhone 16 Pro Titanium & MacBook Pro Hardware Frames — Deep Realistic Elevation */
+.phone,.phone-post{
+  border:11px solid #1C1C1E;
+  border-radius:48px;
+  box-shadow:0 12px 24px rgba(0,0,0,.2),0 34px 72px rgba(0,0,0,.32),inset 0 0 0 2px rgba(255,255,255,.24);
+}
+.phone::before{width:84px;height:24px;top:10px;border-radius:999px;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.laptop .screen{
+  border:14px solid #161618;
+  border-bottom-width:20px;
+  border-radius:22px 22px 0 0;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);
+}
+.laptop{filter:drop-shadow(0 12px 18px rgba(0,0,0,.18)) drop-shadow(0 30px 44px rgba(0,0,0,.24))}
+.laptop .base{background:linear-gradient(#E5E5EA,#B2B2BC)}
+
+/* Icon Badges — iOS App Icon Squircle feel */
+.ic{
+  background:rgba(255,255,255,.86);
+  border:1.5px solid rgba(224,30,38,.28);
+  border-radius:20px;
+  box-shadow:inset 0 1px 0 #fff,0 6px 16px rgba(224,30,38,.1);
+}
+.logo-chip,.logo-sq,.ov-logo{
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 10px 26px rgba(0,0,0,.14);
+}
+
+/* iOS Segmented Language Toggle & Frosted Marquee */
+.lang-toggle{
+  background:rgba(255,255,255,.74);
+  backdrop-filter:blur(26px) saturate(190%);
+  -webkit-backdrop-filter:blur(26px) saturate(190%);
+  border:1px solid rgba(255,255,255,.88);
+  box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.12);
+  padding:4px;
+}
+.lang-toggle button{color:#6E6E73;transition:all 200ms var(--spring)}
+.lang-toggle button[aria-pressed="true"]{background:var(--red);color:#fff;box-shadow:0 3px 10px rgba(224,30,38,.32)}
+.mq{
+  background:rgba(255,255,255,.72);
+  backdrop-filter:blur(20px) saturate(180%);
+  border-block:1px solid rgba(0,0,0,.06);
+}
+.mq span{color:#6E6E73}
+.mq i{color:var(--red)}
+
+/* Accessibility per Apple HIG */
+@media(prefers-reduced-transparency:reduce){
+  .card,.step,.phase,.ptable,.rule,.gantt,.week div,.loop5 div,.shift-row div,.audit div,.pipe .pc,.comp-col,.yt-card,.ep,.ws-card:not(.dark),.lang-toggle,.mq{
+    background:#fff;backdrop-filter:none;
+  }
+  .tag{background:#1D1D1F;backdrop-filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
