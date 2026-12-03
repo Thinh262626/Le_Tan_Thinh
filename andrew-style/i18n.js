@@ -13,7 +13,7 @@ const VI = {
 // ---- 02 resume ----
 "Experience.":"Kinh nghiệm.","Education.":"Học vấn.","Skills.":"Kỹ năng.","*Tools.":"<i>*</i>Công cụ.",
 "TÂM LUXURY – BRAND*":"TÂM LUXURY – BRAND &amp; CONTENT STRATEGIST","2022 – PRESENT":"2022 – NAY",
-"Repositioned a diamond*":"Đưa một cửa hàng kim cương bán lẻ lên vị thế thương hiệu trang sức đặt riêng cao cấp; điều phối đội 8 người phát triển TikTok đạt 610K+ người theo dõi và YouTube 200M+ lượt xem, đóng góp vào 6 tỷ đồng doanh thu.",
+"Repositioned a diamond*":"Đưa một cửa hàng kim cương bán lẻ lên vị thế thương hiệu trang sức đặt riêng cao cấp; điều phối team 6 thành viên phát triển TikTok đạt 610K+ người theo dõi và YouTube 200M+ lượt xem, đóng góp vào 6 tỷ đồng doanh thu.",
 "ARTIST & CHANNEL*":"ARTIST &amp; CHANNEL PROJECTS – CONTENT PRODUCER","2023 – PRESENT":"2023 – NAY",
 "Edited 3 key*":"Dựng 3 tập chính của Vũ Trụ Cò Bay (Phương Mỹ Chi, 4M+ lượt xem); viết lại kịch bản và làm thumbnail cho kênh Jolie Nguyễn (109K+ người đăng ký); xây kênh TikTok cho Ngoại Ngữ Thần Tốc và Ông Chú Sức Khỏe.",
 "T-PRODUCTION STUDIO*":"T-PRODUCTION STUDIO – FOUNDER, AI YOUTUBE AUTOMATION","2024 – PRESENT":"2024 – NAY",
@@ -84,7 +84,7 @@ const VI = {
 "90-day IMC plan":"Kế hoạch IMC 90 ngày",
 "Teasing → Launching*":"Teasing → Launching → Sustaining, kèm thử thách TikTok 30 ngày.",
 // ---- Tâm case ----
-"TÂM LUXURY is a*":"<u><b>TÂM LUXURY</b></u> là thương hiệu kim cương thiên nhiên và trang sức đặt riêng, có showroom tại TP.HCM và Hà Nội (“Hơn cả một chữ Tâm”). Tôi tham gia đưa thương hiệu từ cửa hàng truyền thống lên chuẩn cao cấp quốc tế.<small>Vai trò: Brand &amp; Content Strategist · Điều phối đội 8 người · 2022–nay</small>",
+"TÂM LUXURY is a*":"<u><b>TÂM LUXURY</b></u> là thương hiệu kim cương thiên nhiên và trang sức đặt riêng, có showroom tại TP.HCM và Hà Nội (“Hơn cả một chữ Tâm”). Tôi tham gia đưa thương hiệu từ cửa hàng truyền thống lên chuẩn cao cấp quốc tế.<small>Vai trò: Brand &amp; Content Strategist · Điều phối team 6 thành viên · 2022–nay</small>",
 "Consumer Insight":"Insight khách hàng","Strategic Choice":"Hướng chiến lược","What I did":"Tôi đã làm gì","Result":"Kết quả",
 "Buyers spending 50*":"Khách có ngân sách 50–500 triệu đồng còn e ngại mua online: hình ảnh thiếu đồng nhất, sợ mất giá khi đổi nâng cấp, báo giá lại chậm vào giờ cao điểm.",
 "Position as bespoke*":"Định vị là thương hiệu đặt riêng với tay nghề được chứng nhận, không phải tiệm kim cương giá rẻ.",
@@ -150,7 +150,7 @@ const VI = {
 "GIA close-up":"Cận cảnh GIA","Event trailer":"Trailer sự kiện","Flagship showroom":"Showroom chính","3D CAD render":"Render 3D CAD","Wedding rings":"Nhẫn cưới",
 // ---- growth ----
 "Content Production & Growth*":"Sản xuất nội dung và phát triển kênh<br>Tâm Luxury · TikTok · YouTube · 2022–2026",
-"Ran the 4-pillar*":"Triển khai kế hoạch 4 trụ cột trên 3 kênh TikTok và YouTube cùng đội 8 người.",
+"Ran the 4-pillar*":"Triển khai kế hoạch 4 trụ cột trên 3 kênh TikTok và YouTube cùng team 6 thành viên.",
 "Directed macro 4K*":"Đạo diễn các buổi quay kim cương macro 4K, trailer sự kiện và phim thương hiệu “Hơn cả một chữ Tâm”.",
 "Linked every video*":"Gắn mỗi video với lead từ inbox và ưu đãi thu đổi.",
 "610K+ followers and*":"610K+ người theo dõi và 200M+ lượt xem tự nhiên trên TikTok và YouTube.",
@@ -384,7 +384,7 @@ const VI = {
 "Designed and coded an 11-page*":"Thiết kế và lập trình prototype TMĐT 11 trang cho concept VinaFit Whey: danh mục 6 SKU, bảng dinh dưỡng, đặt lịch 1-1, giỏ hàng LocalStorage và xem sản phẩm 3D/AR WebXR.",
 "Tâm Luxury · Website SEO":"Tâm Luxury · SEO Website",
 "Real Work · tamluxury.vn":"Dự án thật · tamluxury.vn",
-"Led keyword architecture*":"Triển khai nghiên cứu từ khóa, cấu trúc Heading/Schema chuẩn On-Page và cụm bài viết SEO nhắm nhóm khách mua kim cương GIA (50–500 triệu).",
+"Contributed to keyword architecture*":"Triển khai nghiên cứu từ khóa, cấu trúc Heading/Schema chuẩn On-Page và cụm bài viết SEO nhắm nhóm khách mua kim cương GIA (50–500 triệu).",
 "ERP + TELEGRAM BOT TELEMETRY":"DỮ LIỆU VẬN HÀNH BOT TELEGRAM + ERP",
 "Quote Response Latency":"Tốc độ phản hồi báo giá",
 "-99.9% FASTER":"NHANH HƠN 99.9%",
@@ -392,7 +392,75 @@ const VI = {
 "looking forward*":"rất mong được đồng hành cùng bạn"
 };
 
-(function () {
+(
+// Upgrades 03/12: Mục 4 (Role & Collaboration, 6-member team) + Mục 5 (MBA/BA & AI Workflow)
+Object.assign(VI,{
+"Role & Collaboration · Transparent Scope":"Vai trò & Phối hợp · Minh bạch phạm vi",
+"Hands-on execution & team collaboration.":"Trực tiếp triển khai & phối hợp đội ngũ.",
+"Brand & Content Strategist · 6-member team":"Brand & Content Strategist · Team 6 thành viên",
+"Hands-on Contribution":"Tham gia & Trực tiếp triển khai",
+"Contributed to brand positioning*":"Tham gia định vị thương hiệu, lập kế hoạch 4 trụ cột nội dung, viết kịch bản Hero, rà soát hình ảnh và nội dung giữ chân khách hàng.",
+"Team & Partner Collaboration":"Phối hợp cùng team & đối tác",
+"Collaborated closely with a 6-member team*":"Phối hợp chặt chẽ cùng team 6 thành viên (quay dựng, thiết kế, social), kết nối 50+ KOLs và tham gia truyền thông Gala 1.000+ VIP.",
+"Content Producer & Channel Partner":"Content Producer & Phối hợp kênh",
+"Edited 3 key episodes of Vũ Trụ Cò Bay*":"Dựng 3 tập quan trọng của Vũ Trụ Cò Bay, cấu trúc lại kịch bản và thiết kế thumbnail/tiêu đề cho kênh YouTube Jolie Nguyễn.",
+"Production Collaboration":"Phối hợp sản xuất",
+"Worked alongside artists, management*":"Phối hợp cùng nghệ sĩ, quản lý nghệ sĩ và ekip hiện trường để giữ đúng nhịp dựng, mạch kể chuyện và cảm xúc.",
+"Social Content Builder (0 → 1)":"Xây kênh Social (0 → 1)",
+"Built the TikTok channel from zero*":"Xây kênh TikTok từ con số 0, thiết kế lịch đăng hàng tuần, công thức kịch bản 60 giây và phễu đăng ký học thử.",
+"Cross-team Collaboration":"Phối hợp liên bộ phận",
+"Partnered with teachers on camera*":"Phối hợp cùng giáo viên đứng hình và bộ phận tư vấn tuyển sinh để gắn nội dung video ngắn với đăng ký học thử.",
+"End-to-End Independent Builder":"Tự triển khai End-to-End",
+"100% Independent Execution":"100% Tự thực hiện độc lập",
+"Executed research, identity, packaging*":"Tự nghiên cứu, thiết kế nhận diện, bao bì, kế hoạch IMC 90 ngày, code web TMĐT 11 trang, Bot CSKH AI và pipeline kênh YouTube tự động.",
+"Practical Value":"Giá trị thực tế",
+"Demonstrates end-to-end ownership*":"Thể hiện khả năng tự chủ toàn diện từ tư duy thương hiệu, thẩm mỹ đến xây dựng quy trình AI ứng dụng.",
+"05 · Research, Systems & AI Workflow":"05 · Nghiên cứu, Hệ thống & Quy trình AI",
+"Academic rigor meets practical AI systems.":"Nền tảng học thuật kết hợp hệ thống AI thực chiến.",
+"MBA · HCMC Open University · GPA 8.5/10":"MBA · ĐH Mở TP.HCM · GPA 8.5/10",
+"AIGC & Purchase Intention Research":"Nghiên cứu AIGC & Ý định mua hàng",
+"Master’s thesis investigating how AI-generated*":"Luận văn Thạc sĩ nghiên cứu tác động của nội dung tạo sinh bằng AI (AIGC) đến niềm tin và ý định mua ngành thời trang & trang sức.",
+"Real-world application: Designing AI visual*":"Ứng dụng thực tế: Thiết kế quy trình hình ảnh & nội dung AI cho Tâm Luxury mà vẫn giữ nguyên cảm xúc cao cấp.",
+"Business Analyst · FPT · MoMo Capstone":"Business Analyst · FPT · Dự án MoMo",
+"Systems Thinking & Process Analysis":"Tư duy Hệ thống & Phân tích Quy trình",
+"Authored full BA documentation*":"Thực hiện trọn bộ tài liệu BA (BRD, FSD, sơ đồ UML, Figma Prototype) cho dự án ví MoMo, kết hợp chuẩn hóa ISO 9001:2015.",
+"Real-world application: Turning ad-hoc*":"Ứng dụng thực tế: Chuyển các đầu việc Marketing rời rạc thành hệ thống đo lường được (Bot < 5s, Catalog QR, Pipeline AI).",
+"AI Content & Sales Automation Workflow (T-Production Studio)":"Quy trình AI Content & Tự động hóa CSKH (T-Production Studio)",
+"-60% post-production time · < 5s customer reply":"Giảm 60% thời gian hậu kỳ · Phản hồi khách < 5 giây",
+"STEP 01":"BƯỚC 01","Brief & Insight":"Brief & Insight",
+"Synthesize market research*":"Tổng hợp dữ liệu thị trường, từ khóa tìm kiếm và nỗi lo khách hàng thành khung nội dung chuẩn.",
+"STEP 02":"BƯỚC 02","AI Script & Hook":"Kịch bản & Hook AI",
+"Generate 3-second hook variants*":"Tạo nhiều biến thể Hook 3 giây đầu, kịch bản dài/ngắn và bộ tiêu đề SEO đồng bộ đa nền tảng.",
+"STEP 03 · -60% TIME":"BƯỚC 03 · -60% THỜI GIAN","AIGC Production":"Sản xuất AIGC",
+"Combine real footage with AI voice*":"Kết hợp cảnh quay thật với AI voice, visual và hậu kỳ để nhân bản 1 video dài thành 4–6 clip dọc.",
+"STEP 04 · < 5 SEC":"BƯỚC 04 · < 5 GIÂY","Auto Publish & Bot":"Đăng tự động & Bot CSKH",
+"Schedule multi-channel releases*":"Lên lịch đăng đa kênh, theo dõi retention và kích hoạt Bot AI báo giá tức thì 24/7."
+});
+
+
+// Mục 6: Tâm Luxury Showroom & Offline Touchpoints (03/12)
+Object.assign(VI,{
+"Bespoke craftsmanship":"Chế tác kim cương riêng",
+"01 · Physical Touchpoints · Tâm Luxury (Real Work)":"01 · Điểm chạm Vật lý · Tâm Luxury (Dự án thực tế)",
+"Showroom experience & offline brand touchpoints.":"Không gian Showroom & điểm chạm thương hiệu.",
+"SHOWROOM EXPERIENCE · HCMC & HÀ NỘI":"TRẢI NGHIỆM SHOWROOM · TP.HCM & HÀ NỘI",
+"Flagship Display & 1-on-1 Consultation":"Không gian trưng bày & Tư vấn 1-1",
+"714–716 Trần Hưng Đạo (HCMC)*":"714–716 Trần Hưng Đạo (Q.5, TP.HCM) & 287A Phố Huế (Hà Nội) — ánh sáng, tủ trưng bày & phòng tiếp khách chuẩn luxury.",
+"GRAND OPENING · HÀ NỘI":"KHAI TRƯƠNG · HÀ NỘI",
+"Launch Campaign & Local SEO":"Chiến dịch Khai trương & SEO địa phương",
+"Aligned website banners, PR/SEO*":"Đồng bộ banner web, bài PR/SEO và truyền thông điểm bán khu vực phía Bắc.",
+"VIP CONSULTATION LOUNGE":"PHÒNG TIẾP KHÁCH VIP",
+"Private Space for VIP & International Partners":"Không gian đón tiếp khách VIP & Đối tác",
+"Builds privacy and trust for 50–500M VND*":"Tạo sự riêng tư, tin cậy khi giao dịch trang sức giá trị 50–500 triệu.",
+"KEY VISUAL & BRAND BANNER":"KEY VISUAL & BANNER THƯƠNG HIỆU",
+"Low-key Black & Metallic Visual System":"Ngôn ngữ thị giác Low-key Đen – Ánh kim",
+"Consistent from web hero banners*":"Nhất quán từ banner website, POSM cửa hàng đến ấn phẩm truyền thông.",
+"OFFLINE ACTIVATION":"HOẠT ĐỘNG OFFLINE",
+"1,000+ VIP Customer Appreciation Gala":"Gala Tri Ân 1.000+ Khách VIP",
+"Large-scale brand activation reinforcing*":"Điểm chạm thương hiệu quy mô lớn củng cố vị thế trong ngành trang sức."
+});
+
+function () {
   const q = new URLSearchParams(location.search);
   let lang = q.get('lang');
   if (!lang) { try { lang = localStorage.getItem('lang'); } catch (e) {} }
