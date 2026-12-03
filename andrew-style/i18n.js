@@ -392,7 +392,6 @@ const VI = {
 "looking forward*":"rất mong được đồng hành cùng bạn"
 };
 
-(
 // Upgrades 03/12: Mục 4 (Role & Collaboration, 6-member team) + Mục 5 (MBA/BA & AI Workflow)
 Object.assign(VI,{
 "Role & Collaboration · Transparent Scope":"Vai trò & Phối hợp · Minh bạch phạm vi",
@@ -457,10 +456,11 @@ Object.assign(VI,{
 "Consistent from web hero banners*":"Nhất quán từ banner website, POSM cửa hàng đến ấn phẩm truyền thông.",
 "OFFLINE ACTIVATION":"HOẠT ĐỘNG OFFLINE",
 "1,000+ VIP Customer Appreciation Gala":"Gala Tri Ân 1.000+ Khách VIP",
-"Large-scale brand activation reinforcing*":"Điểm chạm thương hiệu quy mô lớn củng cố vị thế trong ngành trang sức."
+"Large-scale brand activation reinforcing*":"Điểm chạm thương hiệu quy mô lớn củng cố vị thế trong ngành trang sức.",
+"Role: Brand & Content Strategist · Collaborating with a 6-member team · 2022–present":"Vai trò: Brand & Content Strategist · Phối hợp cùng team 6 thành viên · 2022–nay"
 });
 
-function () {
+(function () {
   const q = new URLSearchParams(location.search);
   let lang = q.get('lang');
   if (!lang) { try { lang = localStorage.getItem('lang'); } catch (e) {} }
